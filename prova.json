@@ -1,7 +1,7 @@
 {
-  "versione": 109,
-  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v109/OrdinaFile-v109.apk",
-  "sha256": "e3f98019da23131231b2d6e585db1a57811a187a644e720db11b379f756c688d",
-  "dimensione": 21265784,
-  "novita": "«Apri il calendario» dopo un avviso apre il giorno dell'evento (prima diceva «evento non trovato»)"
+  "versione": 110,
+  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v110/OrdinaFile-v110.apk",
+  "sha256": "3a9171c6ec640accfecc7a3840238ad9ae5c781c871aa1d2719c0d1de5db886d",
+  "dimensione": 21266164,
+  "novita": "la scelta del calendario è sotto «avvisi nel calendario» ed è grigia se gli avvisi sono spenti"
 }
