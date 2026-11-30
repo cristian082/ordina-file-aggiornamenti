@@ -1,7 +1,7 @@
 {
-  "versione": 112,
-  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v112/OrdinaFile-v112.apk",
-  "sha256": "2f6c07aa768ee4a64ddd540cfdc533a7fbaf719a080d890ac8f38c43ce2eac0d",
-  "dimensione": 21328160,
-  "novita": "backup sul computer – il telefono manda una copia dei file al programma Ordina File per PC"
+  "versione": 113,
+  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v113/OrdinaFile-v113.apk",
+  "sha256": "15e403561280f475e4ca582964c8e638d594bd063a90b7a63915482e107abb8e",
+  "dimensione": 21331696,
+  "novita": "nel gruppo Backup si sceglie dove fare il backup – NAS, computer o tutti e due"
 }
