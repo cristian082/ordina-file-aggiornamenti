@@ -1,7 +1,7 @@
 {
-  "versione": 111,
-  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v111/OrdinaFile-v111.apk",
-  "sha256": "02cc8eee12e301967243b99aad608a45b2fc394d2a6f4a91a84e01617a131c31",
-  "dimensione": 21268768,
-  "novita": "modalità semplice – le opzioni avanzate si nascondono con «Mostra le opzioni avanzate»"
+  "versione": 112,
+  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v112/OrdinaFile-v112.apk",
+  "sha256": "2f6c07aa768ee4a64ddd540cfdc533a7fbaf719a080d890ac8f38c43ce2eac0d",
+  "dimensione": 21328160,
+  "novita": "backup sul computer – il telefono manda una copia dei file al programma Ordina File per PC"
 }
