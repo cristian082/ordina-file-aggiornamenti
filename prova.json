@@ -1,7 +1,7 @@
 {
-  "versione": 108,
-  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v108/OrdinaFile-v108.apk",
-  "sha256": "e459d81efa7dd76ee406a5495accdd102855c65c7c712bcbfbf4e074d2711a57",
-  "dimensione": 21265528,
-  "novita": "gli avvisi vanno nel calendario Google (si vedono anche dal PC); in Impostazioni → App puoi scegliere il calendario"
+  "versione": 109,
+  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v109/OrdinaFile-v109.apk",
+  "sha256": "e3f98019da23131231b2d6e585db1a57811a187a644e720db11b379f756c688d",
+  "dimensione": 21265784,
+  "novita": "«Apri il calendario» dopo un avviso apre il giorno dell'evento (prima diceva «evento non trovato»)"
 }
