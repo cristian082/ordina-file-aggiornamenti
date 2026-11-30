@@ -1,7 +1,7 @@
 {
-  "versione": 107,
-  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v107/OrdinaFile-v107.apk",
-  "sha256": "f6d4bb64c5f14d29ccfd14a64f3d7ca16eaccb85f43720d1e9e51c5b451ea533",
-  "dimensione": 21258580,
-  "novita": "gli avvisi ora vengono aggiunti davvero al calendario, con promemoria, quando tocchi «Aggiungi»"
+  "versione": 108,
+  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v108/OrdinaFile-v108.apk",
+  "sha256": "e459d81efa7dd76ee406a5495accdd102855c65c7c712bcbfbf4e074d2711a57",
+  "dimensione": 21265528,
+  "novita": "gli avvisi vanno nel calendario Google (si vedono anche dal PC); in Impostazioni → App puoi scegliere il calendario"
 }
