@@ -1,7 +1,7 @@
 {
-  "versione": 113,
-  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v113/OrdinaFile-v113.apk",
-  "sha256": "15e403561280f475e4ca582964c8e638d594bd063a90b7a63915482e107abb8e",
-  "dimensione": 21331696,
-  "novita": "nel gruppo Backup si sceglie dove fare il backup – NAS, computer o tutti e due"
+  "versione": 114,
+  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v114/OrdinaFile-v114.apk",
+  "sha256": "8fb8e1bed3098d251d32253d1b5d95e9853b5fad6628d2be1d27bb9d6944b992",
+  "dimensione": 21353048,
+  "novita": "il computer conta come il NAS – libera spazio, cose da fare e avvisi «solo qui»"
 }
