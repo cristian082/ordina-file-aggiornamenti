@@ -1,7 +1,7 @@
 {
-  "versione": 114,
-  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v114/OrdinaFile-v114.apk",
-  "sha256": "8fb8e1bed3098d251d32253d1b5d95e9853b5fad6628d2be1d27bb9d6944b992",
-  "dimensione": 21353048,
-  "novita": "il computer conta come il NAS – libera spazio, cose da fare e avvisi «solo qui»"
+  "versione": 115,
+  "apk": "https://github.com/cristian082/ordina-file-aggiornamenti/releases/download/v115/OrdinaFile-v115.apk",
+  "sha256": "94bd623acfaa5251b91205cd453c9c795f8f24e29801df7a33961c177e94ac51",
+  "dimensione": 21353088,
+  "novita": "un backup alla volta – se ci sono NAS e computer, uno aspetta che l'altro finisca"
 }
